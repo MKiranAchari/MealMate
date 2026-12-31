@@ -1,0 +1,17 @@
+# cache
+**/*pyc*/**
+
+# database
+**/migrations/**
+db.*
+
+# build files
+**/build/**
+**/dist/**
+
+# dev script helper 
+/scrape
+
+# env infra
+.env
+.venv
